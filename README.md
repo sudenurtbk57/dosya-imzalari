@@ -3,7 +3,7 @@
 |Dosya Adı|Uzantı|Gerçek Format|İlk Baytlar (Hex)|Metin Karşılığı|Gözlenen/Beklenen Davranış|
 |-|-|-|-|-|-|
 |seoul.png|Yok/PNG|PNG|89 50 4E 47 0D 0A 1A 0A|.PNG....|İlk baytlarda PNG imzası görülür, uzantı görünmese de içerik resim formatındadır.|
-|try|Yok/PDF|PDF|25 50 44 46 2D|%PDF-|Başlangıçta %PDF- imzası yer alır, dosya yapısı PDF belgesidir.|
+|try.pdf|Yok/PDF|PDF|25 50 44 46 2D|%PDF-|Başlangıçta %PDF- imzası yer alır, dosya yapısı PDF belgesidir.|
 |try.zip|.zip|ZIP Arşiv|50 4B 03 04|PK...|PK başlığı sıkıştırılmış arşiv formatını gösterir.|
 |sahte.png|.png (sahte)|PDF (try kopyası)|25 50 44 46 2D|%PDF-|Uzantısı .png olsa da ilk baytlar PDF kalır, uzantı tek başına yanıltıcıdır.|
 ## Çıkarımlar
