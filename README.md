@@ -9,7 +9,7 @@
 ## Çıkarımlar
 * Uzantı tek başına güvenilir değildir: sahte.png örneğinde görüldüğü gibi uzantı .png olsa da ilk baytlar dosyanın gerçekte PDF olduğunu gösterir.
 * İlk baytlar (magic bytes) gerçek türü belirler: uzantı eksik veya değiştirilmiş olsa da başlangıçtaki hex imzaları (89 50 4E 47, 25 50 44 46, 50 4B 03 04) asıl dosya formatını doğrular.
-## Ekran Goruntuleri
+## Ekran Görüntüleri
 ![seoul-hex](./seoul-hex.png)
 ![try-hex](./try-hex.png)
 ![try-zip-hex](./try-zip-hex.png)
